@@ -2,17 +2,21 @@
 
 > **Greenside** es una plataforma y empresa de soluciones energéticas renovables nacida en Mendoza, Argentina. Fundada por **Agustín Vaca Cornejo**, un joven emprendedor cuyano enfocado en revolucionar el acceso a la energía limpia a través de la tecnología y la ingeniería de vanguardia.
 
+📌 **Documentación de Contexto y Auditoría:** Ver [CONTEXTO_PROYECTO.md](./CONTEXTO_PROYECTO.md) para consultar la arquitectura completa, reglas de negocio, estado de las secciones y hoja de ruta del Simulador 2.0.
+
 ---
 
 ## 🚀 Características de la Landing Page
 
 - 🌟 **Identidad de Marca**: Integración del logo oficial de Greenside y estética moderna dark mode con acentos esmeralda y solares.
-- 📖 **Sección Storytelling / Misión**: La historia y visión de Agustín Vaca Cornejo, con enfoque en el desarrollo productivo y sustentable de Mendoza.
-- 🧮 **Calculadora de Ahorro Solar Interactiva**: Permite a usuarios residenciales, comerciales y agrícolas calcular su ahorro mensual, anual y reducción de huella de CO₂.
-- ⚡ **Servicios Integrales**: Cobertura para Residencial, Comercial e Industrial, y Agro / Bombeo solar.
-- 🛠️ **Proceso de 4 Pasos & Garantías**: Transparencia técnica, componentes Tier-1 y soporte en el marco de la Ley de Generación Distribuida (Ley 27.424).
-- 💬 **Conversión Directa**: Formulario y botón flotante integrados directamente con WhatsApp.
-- ⚡ **Tecnologías**: React 19, TypeScript, Vite, Tailwind CSS v4, Lucide Icons.
+- ⚡ **Soluciones Llave en Mano (4 Pilares)**: Cobertura para **Residencial**, **Comercial / Bodegas / PyMEs**, **Agro / Bombeo Solar** y **Planes de Mantenimiento Preventivo (O&M)**.
+- 🧰 **Planes de Mantenimiento Preventivo (O&M)**: Bloque dedicado de abonos periódicos (Semestral, Trimestral y Agro) para sistemas solares ya instalados (limpieza técnica anti-*soiling*, revisión eléctrica y termográfica de tableros/protecciones, control de anclajes post-Zonda y auditoría de rendimiento).
+- 📸 **Sección 'Obras Realizadas' (Portfolio Real)**: Galería interactiva con visor Lightbox a pantalla completa y ficha técnica de instalaciones reales en Mendoza.
+- 🗺️ **Atlas de Potencial Solar en Mendoza**: Datos de irradiación (HSP) y rendimiento por oasis productivo (Gran Mendoza, Valle de Uco, Zona Este y Sur Mendocino).
+- 📖 **Sección Storytelling / Misión**: La historia y visión de Agustín Vaca Cornejo.
+- 🧮 **Simulador Solar (En calibración EPRE + Comparativa Diésel)**: Encapsulado bajo el flag `SHOW_SIMULATOR` en `src/App.tsx` mientras se calibran los cuadros tarifarios reales de Mendoza y la comparativa contra generadores a gasoil.
+- 💬 **Conversión Directa**: Formulario inteligente y botón flotante integrados directamente con WhatsApp (`+54 9 2614 68-0772`).
+- ⚡ **Tecnologías**: React 19, TypeScript, Vite 6, Tailwind CSS v4, Lucide Icons.
 
 ---
 
