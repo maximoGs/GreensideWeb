@@ -248,8 +248,8 @@ export default function App() {
   return (
     <div className="min-h-screen bg-[#070b09] text-slate-100 selection:bg-emerald-500 selection:text-white">
       {/* Top Banner con Beneficio de Relevamiento Técnico */}
-      <div className="bg-gradient-to-r from-emerald-950 via-teal-950 to-[#1c1608] border-b border-emerald-500/25 py-2.5 px-4 text-center text-xs sm:text-sm font-medium text-emerald-100 flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1">
-        <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-[11px] font-bold uppercase tracking-wider">
+      <div className="bg-gradient-to-r from-emerald-950 via-teal-950 to-[#1c1608] border-b border-emerald-500/25 py-2.5 px-3 sm:px-4 text-center text-[11px] sm:text-sm font-medium text-emerald-100 flex flex-wrap items-center justify-center gap-x-2 gap-y-1 leading-snug">
+        <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-[10px] sm:text-[11px] font-bold uppercase tracking-wider">
           <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-ping"></span>
           Beneficio Greenside
         </span>
@@ -263,32 +263,32 @@ export default function App() {
           href="#contacto"
           className="underline decoration-emerald-400/70 hover:text-emerald-300 font-semibold inline-flex items-center gap-0.5 transition-colors"
         >
-          Solicitar visita técnica <ChevronRight className="w-3.5 h-3.5" />
+          Solicitar visita técnica <ChevronRight className="w-3.5 h-3.5 flex-shrink-0" />
         </a>
       </div>
 
       {/* Navbar Flotante */}
       <header className="sticky top-0 z-40 backdrop-blur-xl bg-[#080d0a]/88 border-b border-white/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
-          <a href="#" className="flex items-center gap-3 group flex-shrink-0">
-            <div className="relative bg-white rounded-xl px-2 py-1.5 shadow-[0_0_22px_rgba(16,185,129,0.22)] group-hover:shadow-[0_0_30px_rgba(16,185,129,0.42)] transition-all duration-300">
+        <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 h-18 sm:h-20 flex items-center justify-between gap-2.5 sm:gap-4">
+          <a href="#" className="flex items-center gap-2.5 sm:gap-3 group min-w-0">
+            <div className="relative bg-white rounded-xl px-1.5 sm:px-2 py-1 sm:py-1.5 shadow-[0_0_22px_rgba(16,185,129,0.22)] group-hover:shadow-[0_0_30px_rgba(16,185,129,0.42)] transition-all duration-300 flex-shrink-0">
               <img
                 src={ASSETS.logo}
                 alt="Greenside Energía Solar"
                 width="44"
                 height="44"
                 fetchPriority="high"
-                className="h-9 sm:h-10 w-auto object-contain transition-transform group-hover:scale-105 duration-300"
+                className="h-8 sm:h-10 w-auto object-contain transition-transform group-hover:scale-105 duration-300"
               />
             </div>
-            <div className="flex flex-col">
-              <span className="text-lg sm:text-xl font-extrabold tracking-tight text-white font-display flex items-center gap-1.5">
-                Greenside
-                <span className="text-emerald-400 text-[10px] sm:text-[11px] font-sans font-bold px-2 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/30">
+            <div className="flex flex-col min-w-0">
+              <span className="text-base sm:text-xl font-extrabold tracking-tight text-white font-display flex flex-wrap items-center gap-1 sm:gap-1.5 leading-tight">
+                <span>Greenside</span>
+                <span className="text-emerald-400 text-[10px] sm:text-[11px] font-sans font-bold px-1.5 sm:px-2 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 whitespace-nowrap">
                   Energía Solar
                 </span>
               </span>
-              <span className="text-[10px] text-emerald-400/80 tracking-[0.16em] font-semibold uppercase">
+              <span className="text-[9px] sm:text-[10px] text-emerald-400/80 tracking-[0.12em] sm:tracking-[0.16em] font-semibold uppercase leading-tight mt-0.5">
                 Ingeniería & O&M • Mendoza
               </span>
             </div>
@@ -413,23 +413,23 @@ export default function App() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div className="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
               {/* Columna Izquierda: Propuesta de Valor */}
-              <div className="lg:col-span-7 text-center lg:text-left space-y-6">
-                <div className="flex flex-wrap items-center justify-center lg:justify-start gap-2.5">
-                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-950/90 border border-emerald-500/30 text-emerald-300 text-xs font-medium backdrop-blur-md">
-                    <Sparkles className="w-3.5 h-3.5 text-amber-400" />
+              <div className="lg:col-span-7 text-center lg:text-left space-y-5 sm:space-y-6 min-w-0">
+                <div className="flex flex-wrap items-center justify-center lg:justify-start gap-2">
+                  <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-2xl sm:rounded-full bg-emerald-950/90 border border-emerald-500/30 text-emerald-300 text-[11px] sm:text-xs font-medium backdrop-blur-md leading-snug">
+                    <Sparkles className="w-3.5 h-3.5 text-amber-400 flex-shrink-0" />
                     <span>Ingeniería Fotovoltaica, Térmica & O&M en Mendoza</span>
                   </div>
                   <a
                     href="#obras"
-                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-amber-500/12 hover:bg-amber-500/20 border border-amber-400/35 text-amber-200 text-xs font-semibold transition-colors"
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-amber-500/12 hover:bg-amber-500/20 border border-amber-400/35 text-amber-200 text-[11px] sm:text-xs font-semibold transition-colors"
                   >
-                    <Mountain className="w-3.5 h-3.5 text-amber-400" />
+                    <Mountain className="w-3.5 h-3.5 text-amber-400 flex-shrink-0" />
                     <span>Última obra: Uspallata</span>
-                    <ChevronRight className="w-3.5 h-3.5 text-amber-400" />
+                    <ChevronRight className="w-3.5 h-3.5 text-amber-400 flex-shrink-0" />
                   </a>
                 </div>
 
-                <h1 className="text-4xl sm:text-5xl lg:text-[3.55rem] font-extrabold tracking-tight leading-[1.06] text-white">
+                <h1 className="text-[2rem] sm:text-5xl lg:text-[3.55rem] font-extrabold tracking-tight leading-[1.1] sm:leading-[1.06] text-white break-words">
                   Transformá el sol de Mendoza en{' '}
                   <span className="bg-gradient-to-r from-emerald-400 via-teal-300 to-amber-300 bg-clip-text text-transparent">
                     rentabilidad y soberanía energética
@@ -508,23 +508,23 @@ export default function App() {
               </div>
 
               {/* Columna Derecha: Tarjeta Showcase Real (Obra Uspallata + Ingeniería) */}
-              <div className="lg:col-span-5 relative">
+              <div className="lg:col-span-5 relative min-w-0">
                 <div className="relative mx-auto max-w-lg lg:max-w-none">
                   <div className="absolute -inset-1.5 bg-gradient-to-r from-emerald-500 via-teal-500 to-amber-500 rounded-3xl blur-xl opacity-25 pointer-events-none"></div>
 
-                  <div className="relative rounded-3xl bg-gradient-to-b from-[#121d17] to-[#090f0c] border border-white/15 p-5 sm:p-6 shadow-2xl space-y-4">
+                  <div className="relative rounded-3xl bg-gradient-to-b from-[#121d17] to-[#090f0c] border border-white/15 p-4 sm:p-6 shadow-2xl space-y-4">
                     {/* Header de Showcase */}
-                    <div className="flex items-center justify-between gap-2 pb-3 border-b border-white/10">
-                      <div className="flex items-center gap-2.5 min-w-0">
-                        <span className="flex h-2.5 w-2.5 relative flex-shrink-0">
+                    <div className="flex flex-wrap items-start justify-between gap-2 pb-3 border-b border-white/10">
+                      <div className="flex items-start gap-2.5 min-w-0">
+                        <span className="flex h-2.5 w-2.5 relative flex-shrink-0 mt-1">
                           <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                           <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400"></span>
                         </span>
-                        <div className="truncate">
+                        <div className="min-w-0">
                           <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-400 block">
                             Último Trabajo Entregado
                           </span>
-                          <h2 className="text-sm font-bold text-white truncate">
+                          <h2 className="text-sm font-bold text-white leading-snug">
                             Valle de Uspallata • Alta Montaña, Mendoza
                           </h2>
                         </div>
@@ -545,11 +545,12 @@ export default function App() {
                         fetchPriority="high"
                         className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
                       />
-                      <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/85 via-black/35 to-transparent"></div>
-                      <div className="absolute bottom-3 left-3.5 right-3.5 flex items-end justify-between gap-2">
-                        <div>
+                      <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-black/90 via-black/45 to-transparent"></div>
+                      <div className="absolute bottom-3 left-3 right-3 flex flex-wrap sm:flex-nowrap items-end justify-between gap-2">
+                        <div className="min-w-0">
                           <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-300">
-                            <MapPin className="w-3 h-3 text-amber-400" /> Uspallata, Las Heras
+                            <MapPin className="w-3 h-3 text-amber-400 flex-shrink-0" /> Uspallata,
+                            Las Heras
                           </span>
                           <p className="text-xs sm:text-sm font-bold text-white leading-snug">
                             Sistema Fotovoltaico N-Type + Termotanque Solar
@@ -563,27 +564,28 @@ export default function App() {
                     </a>
 
                     {/* Indicadores Técnicos de Obra & Servicio */}
-                    <div className="grid grid-cols-2 gap-3">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                       <div className="bg-[#070b09] p-3.5 rounded-2xl border border-white/8">
                         <div className="text-[11px] text-slate-400 flex items-center gap-1.5">
-                          <Sun className="w-3.5 h-3.5 text-amber-400" /> Radiación en Altura
+                          <Sun className="w-3.5 h-3.5 text-amber-400 flex-shrink-0" /> Radiación en
+                          Altura
                         </div>
-                        <div className="text-base sm:text-lg font-bold text-emerald-400 font-mono mt-1">
+                        <div className="text-base sm:text-lg font-bold text-emerald-400 font-mono mt-1 leading-tight">
                           ~6.0 HSP / día
                         </div>
-                        <div className="text-[10px] text-slate-400 mt-0.5">
+                        <div className="text-[11px] text-slate-400 mt-0.5">
                           Óptimo rendimiento térmico
                         </div>
                       </div>
                       <div className="bg-[#070b09] p-3.5 rounded-2xl border border-white/8">
                         <div className="text-[11px] text-slate-400 flex items-center gap-1.5">
-                          <BatteryCharging className="w-3.5 h-3.5 text-emerald-400" /> Respaldo &
-                          Red
+                          <BatteryCharging className="w-3.5 h-3.5 text-emerald-400 flex-shrink-0" />{' '}
+                          Respaldo & Red
                         </div>
-                        <div className="text-base sm:text-lg font-bold text-amber-300 font-mono mt-1">
+                        <div className="text-base sm:text-lg font-bold text-amber-300 font-mono mt-1 leading-tight">
                           Ley 27.424 + Litio
                         </div>
-                        <div className="text-[10px] text-slate-400 mt-0.5">
+                        <div className="text-[11px] text-slate-400 mt-0.5">
                           On-Grid, Híbrido y Off-Grid
                         </div>
                       </div>
@@ -730,7 +732,7 @@ export default function App() {
                   </div>
 
                   {/* Miniaturas de selección de toma */}
-                  <div className="grid grid-cols-2 gap-3.5">
+                  <div className="grid grid-cols-2 gap-3">
                     {featuredProject.photos.map((photo, index) => {
                       const isActive = activePhotoIndex === index;
                       return (
@@ -738,13 +740,13 @@ export default function App() {
                           key={photo.id}
                           type="button"
                           onClick={() => setActivePhotoIndex(index)}
-                          className={`group rounded-2xl overflow-hidden border text-left transition-all cursor-pointer flex items-center gap-3 p-2.5 ${
+                          className={`group rounded-2xl overflow-hidden border text-left transition-all cursor-pointer flex flex-col sm:flex-row sm:items-center gap-2.5 sm:gap-3 p-2.5 ${
                             isActive
                               ? 'bg-emerald-500/15 border-emerald-400 shadow-lg shadow-emerald-500/10'
                               : 'bg-white/[0.02] border-white/10 hover:bg-white/5 hover:border-white/25'
                           }`}
                         >
-                          <div className="w-20 sm:w-24 aspect-[4/3] rounded-xl overflow-hidden flex-shrink-0 border border-white/10 bg-black">
+                          <div className="w-full sm:w-24 aspect-[4/3] rounded-xl overflow-hidden flex-shrink-0 border border-white/10 bg-black">
                             <img
                               src={photo.src}
                               alt={photo.title}
@@ -753,18 +755,18 @@ export default function App() {
                               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                             />
                           </div>
-                          <div className="min-w-0 pr-1">
+                          <div className="min-w-0">
                             <span
-                              className={`text-[10px] font-bold uppercase tracking-wider block truncate ${
+                              className={`text-[10px] font-bold uppercase tracking-wider block leading-snug ${
                                 isActive ? 'text-emerald-300' : 'text-slate-400'
                               }`}
                             >
                               Toma 0{index + 1} • {index === 0 ? 'Panorámica' : 'Cenital Aérea'}
                             </span>
-                            <span className="text-xs sm:text-sm font-bold text-white block truncate mt-0.5">
+                            <span className="text-xs sm:text-sm font-bold text-white block leading-snug mt-0.5">
                               {photo.title}
                             </span>
-                            <span className="text-[11px] text-slate-400 hidden sm:block truncate mt-0.5">
+                            <span className="text-[11px] text-slate-400 hidden sm:block mt-0.5">
                               Uspallata, Mendoza
                             </span>
                           </div>
@@ -775,20 +777,20 @@ export default function App() {
                 </div>
 
                 {/* Columna Ficha Técnica de Ingeniería */}
-                <div className="lg:col-span-5 flex flex-col justify-between space-y-6">
+                <div className="lg:col-span-5 flex flex-col justify-between space-y-6 min-w-0">
                   <div className="space-y-5">
                     <div className="flex flex-wrap items-center gap-2">
                       <span className="px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/35 text-emerald-300 text-xs font-bold">
                         {featuredProject.badge}
                       </span>
                       <span className="px-2.5 py-1 rounded-full bg-amber-500/10 border border-amber-500/25 text-amber-300 text-xs font-semibold flex items-center gap-1">
-                        <MapPin className="w-3.5 h-3.5" /> {featuredProject.location}
+                        <MapPin className="w-3.5 h-3.5 flex-shrink-0" /> {featuredProject.location}
                       </span>
                     </div>
 
                     <div>
-                      <div className="text-xs font-semibold text-amber-400 uppercase tracking-wider flex items-center gap-1.5">
-                        <Mountain className="w-3.5 h-3.5" />
+                      <div className="text-xs font-semibold text-amber-400 uppercase tracking-wider flex items-start gap-1.5 leading-snug">
+                        <Mountain className="w-3.5 h-3.5 flex-shrink-0 mt-0.5" />
                         <span>{featuredProject.category}</span>
                       </div>
                       <h3 className="text-2xl sm:text-3xl font-extrabold text-white mt-1.5 leading-tight">
@@ -804,7 +806,7 @@ export default function App() {
                     </p>
 
                     {/* Grilla de Especificaciones */}
-                    <div className="grid grid-cols-2 gap-2.5 pt-1">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
                       {featuredProject.specs.map((spec, idx) => (
                         <div
                           key={idx}
@@ -1434,7 +1436,7 @@ export default function App() {
             </div>
 
             {/* Selector de 5 Zonas Clave de Mendoza */}
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 mb-8">
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-3 mb-8">
               {(Object.keys(MENDOZA_REGIONS) as RegionKey[]).map((key) => {
                 const reg = MENDOZA_REGIONS[key];
                 const active = selectedRegion === key;
@@ -1443,7 +1445,9 @@ export default function App() {
                     key={key}
                     type="button"
                     onClick={() => setSelectedRegion(key)}
-                    className={`p-3.5 rounded-2xl border text-left transition-all flex items-center justify-between gap-2 cursor-pointer ${
+                    className={`p-3 sm:p-3.5 rounded-2xl border text-left transition-all flex items-center justify-between gap-2 cursor-pointer ${
+                      key === 'uspallata_montana' ? 'col-span-2 sm:col-span-1' : ''
+                    } ${
                       active
                         ? 'bg-gradient-to-r from-emerald-500/20 to-teal-500/10 border-emerald-400 text-white shadow-lg shadow-emerald-500/10'
                         : 'bg-white/[0.03] border-white/10 text-slate-400 hover:bg-white/5 hover:text-slate-200'
@@ -1468,25 +1472,26 @@ export default function App() {
             </div>
 
             {/* Panel de Región Seleccionada */}
-            <div className="rounded-3xl bg-gradient-to-br from-[#121c17] via-[#0d1511] to-[#090f0c] border border-white/12 p-6 sm:p-10 shadow-2xl">
-              <div className="grid lg:grid-cols-12 gap-8 items-center">
-                <div className="lg:col-span-7 space-y-5">
+            <div className="rounded-3xl bg-gradient-to-br from-[#121c17] via-[#0d1511] to-[#090f0c] border border-white/12 p-5 sm:p-10 shadow-2xl">
+              <div className="grid lg:grid-cols-12 gap-7 sm:gap-8 items-center">
+                <div className="lg:col-span-7 space-y-5 min-w-0">
                   <div className="flex flex-wrap items-center gap-2">
-                    <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-xs font-semibold">
-                      <Sun className="w-3.5 h-3.5" /> {currentRegion.zones}
+                    <div className="inline-flex items-start sm:items-center gap-2 px-3 py-1.5 rounded-2xl sm:rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-xs font-semibold leading-snug">
+                      <Sun className="w-3.5 h-3.5 flex-shrink-0 mt-0.5 sm:mt-0" />
+                      <span>{currentRegion.zones}</span>
                     </div>
                     {currentRegion.hasFeaturedWork && (
                       <a
                         href="#obras"
-                        className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/35 text-emerald-300 text-xs font-bold hover:bg-emerald-500/25 transition-colors"
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-500/15 border border-emerald-400/35 text-emerald-300 text-xs font-bold hover:bg-emerald-500/25 transition-colors"
                       >
-                        <Camera className="w-3.5 h-3.5" />
-                        <span>Ver nuestra última obra en Uspallata →</span>
+                        <Camera className="w-3.5 h-3.5 flex-shrink-0" />
+                        <span>Ver última obra en Uspallata →</span>
                       </a>
                     )}
                   </div>
 
-                  <h3 className="text-2xl sm:text-3xl font-extrabold text-white">
+                  <h3 className="text-2xl sm:text-3xl font-extrabold text-white leading-tight">
                     {currentRegion.name}
                   </h3>
                   <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
@@ -1500,7 +1505,7 @@ export default function App() {
                     {currentRegion.idealFor.map((item, idx) => (
                       <div
                         key={idx}
-                        className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-200"
+                        className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-200 leading-relaxed"
                       >
                         <CheckCircle2 className="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" />
                         <span>{item}</span>
@@ -1509,18 +1514,18 @@ export default function App() {
                   </div>
                 </div>
 
-                <div className="lg:col-span-5 grid gap-4">
-                  <div className="grid grid-cols-2 gap-4">
-                    <div className="p-5 rounded-2xl bg-[#070b09] border border-white/10">
+                <div className="lg:col-span-5 grid gap-4 min-w-0">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                    <div className="p-4 sm:p-5 rounded-2xl bg-[#070b09] border border-white/10">
                       <div className="text-xs text-slate-400">Irradiación Media</div>
-                      <div className="text-lg sm:text-xl font-extrabold text-amber-400 font-mono mt-1">
+                      <div className="text-base sm:text-lg font-extrabold text-amber-400 font-mono mt-1 leading-snug">
                         {currentRegion.hsp}
                       </div>
                       <div className="text-[11px] text-slate-500 mt-1">Promedio anual diario</div>
                     </div>
-                    <div className="p-5 rounded-2xl bg-[#070b09] border border-white/10">
+                    <div className="p-4 sm:p-5 rounded-2xl bg-[#070b09] border border-white/10">
                       <div className="text-xs text-slate-400">Rendimiento Específico</div>
-                      <div className="text-lg sm:text-xl font-extrabold text-emerald-400 font-mono mt-1">
+                      <div className="text-base sm:text-lg font-extrabold text-emerald-400 font-mono mt-1 leading-snug">
                         {currentRegion.yieldPerKwp}
                       </div>
                       <div className="text-[11px] text-slate-500 mt-1">Energía limpia anual</div>
@@ -1566,30 +1571,30 @@ export default function App() {
                         <Sun className="w-3.5 h-3.5" /> Liderazgo Joven en Cuyo
                       </div>
 
-                      <div className="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-3 z-10">
-                        <div>
+                      <div className="absolute bottom-3.5 left-3.5 right-3.5 sm:bottom-4 sm:left-4 sm:right-4 flex items-end justify-between gap-2.5 z-10">
+                        <div className="min-w-0">
                           <span className="inline-block text-[10px] font-bold uppercase tracking-widest text-emerald-400 bg-emerald-950/90 border border-emerald-500/30 px-2.5 py-0.5 rounded-full mb-1.5">
                             Fundador & Director
                           </span>
-                          <h3 className="text-xl font-extrabold text-white">
+                          <h3 className="text-lg sm:text-xl font-extrabold text-white leading-tight">
                             Agustín Vaca Cornejo
                           </h3>
-                          <p className="text-xs text-slate-300">
+                          <p className="text-[11px] sm:text-xs text-slate-300 mt-0.5">
                             Greenside Energía Solar • Mendoza
                           </p>
                         </div>
-                        <div className="bg-white rounded-xl p-1.5 shadow-lg flex-shrink-0">
+                        <div className="bg-white rounded-xl p-1 sm:p-1.5 shadow-lg flex-shrink-0">
                           <img
                             src={ASSETS.logo}
                             alt="Greenside"
                             loading="lazy"
-                            className="h-9 w-auto object-contain"
+                            className="h-7 sm:h-9 w-auto object-contain"
                           />
                         </div>
                       </div>
                     </div>
 
-                    <div className="mt-5 grid grid-cols-2 gap-3">
+                    <div className="mt-4 sm:mt-5 grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3">
                       <div className="p-3 rounded-xl bg-white/[0.03] border border-white/5 flex items-center gap-2.5 text-xs text-slate-300">
                         <Award className="w-4 h-4 text-amber-400 flex-shrink-0" />
                         <span>Trato directo de principio a fin</span>
@@ -1751,10 +1756,10 @@ export default function App() {
               </div>
               <a
                 href="#contacto"
-                className="w-full md:w-auto px-6 py-3.5 rounded-xl text-xs sm:text-sm font-bold text-slate-950 bg-emerald-400 hover:bg-emerald-300 transition-all flex items-center justify-center gap-2 whitespace-nowrap shadow-lg"
+                className="w-full md:w-auto px-6 py-3.5 rounded-xl text-xs sm:text-sm font-bold text-slate-950 bg-emerald-400 hover:bg-emerald-300 transition-all flex items-center justify-center gap-2 text-center sm:whitespace-nowrap shadow-lg"
               >
                 <span>Agendar Relevamiento Ahora</span>
-                <ExternalLink className="w-4 h-4" />
+                <ExternalLink className="w-4 h-4 flex-shrink-0" />
               </a>
             </div>
           </div>
@@ -2023,9 +2028,9 @@ export default function App() {
 
                     <button
                       type="submit"
-                      className="w-full py-4 rounded-xl font-bold bg-gradient-to-r from-emerald-500 via-emerald-400 to-teal-400 hover:from-emerald-400 hover:to-teal-300 text-slate-950 text-sm sm:text-base shadow-[0_10px_30px_rgba(16,185,129,0.3)] flex items-center justify-center gap-2 transition-all transform hover:-translate-y-0.5 cursor-pointer"
+                      className="w-full py-4 px-4 rounded-xl font-bold bg-gradient-to-r from-emerald-500 via-emerald-400 to-teal-400 hover:from-emerald-400 hover:to-teal-300 text-slate-950 text-sm sm:text-base shadow-[0_10px_30px_rgba(16,185,129,0.3)] flex items-center justify-center gap-2 text-center leading-snug transition-all transform hover:-translate-y-0.5 cursor-pointer"
                     >
-                      <MessageCircle className="w-5 h-5" />
+                      <MessageCircle className="w-5 h-5 flex-shrink-0" />
                       <span>Solicitar Presupuesto / Relevamiento por WhatsApp</span>
                     </button>
 
@@ -2051,15 +2056,15 @@ export default function App() {
           onClick={() => setLightboxIndex(null)}
         >
           <div
-            className="relative max-w-5xl w-full bg-[#0c1410] border border-white/20 rounded-3xl overflow-hidden shadow-2xl"
+            className="relative max-w-5xl w-full max-h-[92dvh] flex flex-col bg-[#0c1410] border border-white/20 rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="flex items-center justify-between px-5 py-3.5 border-b border-white/10 gap-4">
+            <div className="flex items-start justify-between px-4 sm:px-5 py-3.5 border-b border-white/10 gap-3 flex-shrink-0">
               <div className="min-w-0">
-                <span className="text-[11px] font-bold text-emerald-400 uppercase tracking-wider block truncate">
+                <span className="text-[10px] sm:text-[11px] font-bold text-emerald-400 uppercase tracking-wider block leading-snug">
                   {lightboxPhoto.tag}
                 </span>
-                <h3 className="text-sm sm:text-lg font-bold text-white truncate">
+                <h3 className="text-sm sm:text-lg font-bold text-white leading-snug mt-0.5">
                   {lightboxPhoto.title}
                 </h3>
               </div>
@@ -2073,11 +2078,11 @@ export default function App() {
               </button>
             </div>
 
-            <div className="relative bg-black flex items-center justify-center max-h-[74vh] overflow-hidden">
+            <div className="relative bg-black flex items-center justify-center flex-1 min-h-0 overflow-hidden">
               <img
                 src={lightboxPhoto.src}
                 alt={lightboxPhoto.title}
-                className="w-full h-auto max-h-[74vh] object-contain"
+                className="w-full h-auto max-h-[65dvh] sm:max-h-[72dvh] object-contain"
               />
               <button
                 type="button"
