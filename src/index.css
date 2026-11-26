@@ -1,16 +1,45 @@
 @import "tailwindcss";
 
+@theme {
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Space Grotesk', 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
 @layer base {
   * {
     border-color: rgba(255, 255, 255, 0.08);
   }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #070b09;
+    color: #f1f5f9;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  section[id],
+  div[id] {
+    scroll-margin-top: 5.75rem;
+  }
+
+  :focus-visible {
+    outline: 2px solid rgba(52, 211, 153, 0.75);
+    outline-offset: 2px;
+  }
 }
 
-.font-display {
-  font-family: 'Space Grotesk', sans-serif;
+/* Architectural technical grid and ambient glow utilities */
+.bg-engineering-grid {
+  background-size: 44px 44px;
+  background-image:
+    linear-gradient(to right, rgba(16, 185, 129, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(16, 185, 129, 0.04) 1px, transparent 1px);
 }
 
-/* Custom glow and backdrop effects */
 .radial-glow {
   background: radial-gradient(circle at 50% 0%, rgba(16, 185, 129, 0.15), transparent 70%);
 }
@@ -20,14 +49,14 @@
 }
 
 .glass-panel {
-  background: rgba(18, 28, 23, 0.7);
+  background: rgba(16, 26, 21, 0.78);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .glass-panel:hover {
-  border-color: rgba(52, 211, 153, 0.25);
+  border-color: rgba(52, 211, 153, 0.3);
 }
 
 /* Custom scrollbar */
@@ -35,10 +64,10 @@
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #0b100d;
+  background: #070b09;
 }
 ::-webkit-scrollbar-thumb {
-  background: #1e2e25;
+  background: #1a2b22;
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
